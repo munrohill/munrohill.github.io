@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Munro Hill Studio | Online interior design</title>
+  <meta name="claude:search" content="A one-page website for an online interior design studio offering a per-room design package. Visitors read about the service, see portfolio placeholders, steps, pricing and FAQs, and find a section to start a design. The studio works across styles such as Scandinavian, Japandi and mid-century. Warm oat and walnut palette with an elegant serif and a brushstroke hill logo. A draft small-business landing page.">
+  <meta name="description" content="Online interior design in the style that suits you, from Scandinavian and Japandi to mid-century and vintage. One complete design plan per room.">
+
+  <!-- Mark (favicon): the brushstroke hill alone, heavier small-size version. -->
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<!-- DRAFT: the "show-guesses" class outlines every guessed value or
+     placeholder in dashed Oak. Remove the class before launch. -->
+<body class="show-guesses">
+
+  <div class="draft-banner" role="note">
+    Draft preview. Dashed outlines mark guesses and placeholders to confirm.
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="Munro Hill Studio, home">
+        <img src="assets/logo-horizontal-walnut.svg" alt="Munro Hill Studio" width="220" height="40">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#service">Service</a>
+        <a href="#process">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#start" class="btn btn-small">Start your design</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Online interior design</p>
+          <h1>A room you love, designed&nbsp;online.</h1>
+          <p class="lede">Thoughtful, livable rooms in the style that suits you, for any budget. Share your space, and get back a complete design plan you can shop and set up at your own pace.</p>
+          <div class="hero-actions">
+            <a href="#start" class="btn">Start your design</a>
+            <a href="#service" class="link-arrow">See what's included</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="panel">
+            <img src="assets/hill-walnut.svg" alt="" class="panel-hill">
+          </div>
+          <ul class="swatches">
+            <li style="--c:#EDE6DA" title="Oat"></li>
+            <li style="--c:#D9CFC1" title="Linen"></li>
+            <li style="--c:#B08A64" title="Oak"></li>
+            <li style="--c:#5A4636" title="Walnut"></li>
+            <li style="--c:#7A7D63" title="Moss"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Styles -->
+    <section class="principles">
+      <div class="wrap styles-row">
+        <div class="styles-intro">
+          <h3>Your style, not ours</h3>
+          <p>Every design starts from how you want your home to feel. Styles we love working in:</p>
+        </div>
+        <ul class="style-list">
+          <li>Scandinavian</li>
+          <li>Japandi</li>
+          <li>Mid-century modern</li>
+          <li>Warm minimal</li>
+          <li>Vintage and eclectic</li>
+          <li>Modern classic</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="work" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Work</p>
+          <h2>Recent rooms</h2>
+          <p class="section-note guess">The first rooms are in progress. Photos and mood boards will appear here soon.</p>
+        </div>
+        <div class="portfolio">
+          <figure class="card placeholder guess">
+            <div class="card-img" style="--tone:#D9CFC1"><span>Photo coming soon</span></div>
+            <figcaption>
+              <h3>The studio apartment</h3>
+              <p>Living room and bedroom. Japandi, oak and linen.</p>
+            </figcaption>
+          </figure>
+          <figure class="card placeholder guess">
+            <div class="card-img" style="--tone:#CDBBA4"><span>Concept room</span></div>
+            <figcaption>
+              <h3>A warm minimal living room</h3>
+              <p>Concept design. Walnut, wool and a vintage find.</p>
+            </figcaption>
+          </figure>
+          <figure class="card placeholder guess">
+            <div class="card-img" style="--tone:#C9C8B5"><span>Concept room</span></div>
+            <figcaption>
+              <h3>A calm Scandinavian bedroom</h3>
+              <p>Concept design. Pale wood, soft green and cotton.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service -->
+    <section id="service" class="section section-linen">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">The service</p>
+          <h2>One room, one complete plan.</h2>
+          <p>Munro Hill Studio creates a complete, shoppable design plan for your room. Everything runs online, through a short questionnaire, email and a shared design link. No calls or visits needed.</p>
+        </div>
+        <ul class="included">
+          <li><h3>Mood board</h3><p>The look, colors and materials for your room.</p></li>
+          <li><h3>Furniture layout</h3><p>Drawn to your measurements, so everything fits.</p></li>
+          <li><h3>Clickable shopping list</h3><p>Every item, its price and a direct link to buy.</p></li>
+          <li><h3>Styling notes</h3><p>Paint colors, rug sizing, art placement and finishing touches.</p></li>
+          <li><h3>One round of revisions</h3><p>Swap anything that isn't quite right.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>Five simple steps</h2>
+        </div>
+        <ol class="steps">
+          <li><span class="num">01</span><h3>Start</h3><p>Fill out the questionnaire and pay online.</p></li>
+          <li><span class="num">02</span><h3>Share your space</h3><p>Send photos, measurements and anything you're keeping.</p></li>
+          <li><span class="num">03</span><h3>Get your design</h3><p>Your full plan arrives within <span class="guess">7–10 business days</span>.</p></li>
+          <li><span class="num">04</span><h3>Fine-tune</h3><p>Send feedback and get one round of revisions.</p></li>
+          <li><span class="num">05</span><h3>Shop and set up</h3><p>Order at your own pace from the shopping list.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section section-linen">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Pricing</p>
+          <h2>Simple, per-room pricing</h2>
+        </div>
+        <div class="pricing">
+          <div class="price-card">
+            <h3>Single room</h3>
+            <p class="price">$175</p>
+            <p>Mood board, furniture layout, shopping list, styling notes and one revision.</p>
+            <a href="#start" class="btn">Start your design</a>
+          </div>
+          <div class="price-card">
+            <h3>Open-plan space</h3>
+            <p class="price">$250</p>
+            <p>The same package for a space with two zones, such as a living and dining room.</p>
+            <a href="#start" class="btn btn-outline">Start your design</a>
+          </div>
+        </div>
+        <p class="fine-print">Payment is due when you start. Furniture and decor are bought separately, directly from the retailers.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="wrap narrow">
+        <div class="section-head">
+          <p class="eyebrow">Questions</p>
+          <h2>Good to know</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Do we need to meet or video call?</summary>
+            <p>No. Everything runs through the questionnaire, email and a shared design link. You can send questions anytime.</p>
+          </details>
+          <details>
+            <summary>What budget do I need?</summary>
+            <p>Any budget works. You set the number, and every item on your list fits within it.</p>
+          </details>
+          <details>
+            <summary>Can you work with furniture I already own?</summary>
+            <p>Yes. Tell us what you're keeping, and the design is built around it.</p>
+          </details>
+          <details>
+            <summary>I rent. Can I still do this?</summary>
+            <p>Yes. Your design can be fully renter-friendly: no painting, no drilling, or removable options only.</p>
+          </details>
+          <details>
+            <summary>Which rooms do you design?</summary>
+            <p>Living rooms, bedrooms, home offices, dining areas, entryways and small spaces. Kitchen and bathroom renovations are not included.</p>
+          </details>
+          <details>
+            <summary>What if an item sells out?</summary>
+            <p>Your list includes similar alternatives for key pieces, so you're never stuck.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Start CTA -->
+    <section id="start" class="cta">
+      <div class="wrap cta-inner">
+        <img src="assets/logo-primary-cream.svg" alt="" class="cta-logo" width="260" height="101">
+        <h2>Ready for a calmer room?</h2>
+        <p>It all starts with a short questionnaire about your space and your style.</p>
+        <!-- TODO: replace with the Tally or Google Forms intake link -->
+        <a href="#start" class="btn btn-cream guess">Start your design</a>
+        <p class="cta-small">Questions? Email <a href="mailto:hello@munrohill.com" class="guess">hello@munrohill.com</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/mark.svg" alt="" width="40" height="40">
+        <p>Quiet rooms. Natural materials. Things made well.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://www.instagram.com/munrohillstudio/">Instagram</a></li>
+        <li><a href="https://www.pinterest.com/munrohillstudio/">Pinterest</a></li>
+        <li><a href="mailto:hello@munrohill.com">hello@munrohill.com</a></li>
+      </ul>
+      <p class="footer-legal">© 2026 Munro Hill Studio. Some shopping-list links may be affiliate links, which may earn a small commission at no extra cost to you.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
