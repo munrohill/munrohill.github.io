@@ -1,26 +1,27 @@
-/* Munro Hill Studio: one-page site
-   Brand colors and fonts from PROJECT-NOTES.md */
+/* Munro Hill Studio website */
 
 :root {
-  --oat: #EDE6DA;
-  --linen: #D9CFC1;
-  --oak: #B08A64;
-  --walnut: #5A4636;
-  --moss: #7A7D63;
-  --ink: #2E2C2A;
+  /* Palette (2026-12-08). On Blush, only Ink and Dark mauve are for text;
+     Mauve rose, Sage olive and Heather are fills and accents only. */
+  --blush: #F4E6E0;      /* page background */
+  --heather: #D4C2C4;    /* quiet second background */
+  --mauve-rose: #A57B88; /* underlines and accents */
+  --mauve-dark: #7E5163; /* small labels, links, text accents */
+  --sage: #ABA591;       /* hill art and fills; keep apart from the mauves */
+  --ink: #2C2A26;        /* body text, logo, buttons */
 
-  /* Derived tones: change these with the palette */
-  --text-soft: #4a4642;
-  --text-muted: #5f574e;
-  --text-faint: rgba(46, 44, 42, .55);
-  --line-soft: rgba(90, 70, 54, .15);
-  --line: rgba(90, 70, 54, .22);
-  --line-strong: rgba(90, 70, 54, .3);
-  --panel-end: #d1c5b4;
-  --header-bg: rgba(237, 230, 218, .92);
-  --tone-1: #D9CFC1;
-  --tone-2: #CDBBA4;
-  --tone-3: #C9C8B5;
+  /* Derived tones */
+  --text-soft: #45403C;
+  --text-muted: #5C5450;
+  --text-faint: rgba(44, 42, 38, .55);
+  --line-soft: rgba(44, 42, 38, .14);
+  --line: rgba(44, 42, 38, .2);
+  --line-strong: rgba(44, 42, 38, .28);
+  --panel-end: #CDB8BB;
+  --header-bg: rgba(244, 230, 224, .92);
+  --tone-1: #ABA591;
+  --tone-2: #EAD5CD;
+  --tone-3: #D4C2C4;
 
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
@@ -36,7 +37,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
 
 body {
   margin: 0;
-  background: var(--oat);
+  background: var(--blush);
   color: var(--ink);
   font-family: var(--sans);
   font-weight: 300;
@@ -47,7 +48,7 @@ body {
 
 img { max-width: 100%; display: block; }
 
-a { color: var(--walnut); }
+a { color: var(--mauve-dark); }
 
 h1, h2, h3 {
   font-family: var(--serif);
@@ -69,37 +70,37 @@ p { margin: 0 0 1em; }
   font-weight: 500;
   letter-spacing: .28em;
   text-transform: uppercase;
-  color: var(--oak);
+  color: var(--mauve-dark);
   margin-bottom: 1.1rem;
 }
 
 /* Buttons */
 .btn {
   display: inline-block;
-  background: var(--walnut);
-  color: var(--oat);
+  background: var(--ink);
+  color: var(--blush);
   text-decoration: none;
   font-size: .8rem;
   font-weight: 500;
   letter-spacing: .14em;
   text-transform: uppercase;
   padding: 1rem 1.9rem;
-  border: 1px solid var(--walnut);
+  border: 1px solid var(--ink);
   border-radius: 999px;
   white-space: nowrap;
   transition: background .2s, color .2s;
 }
 .btn:hover { background: var(--ink); border-color: var(--ink); }
 .btn-small { padding: .6rem 1.2rem; font-size: .7rem; }
-.btn-outline { background: transparent; color: var(--walnut); }
-.btn-outline:hover { background: var(--walnut); color: var(--oat); border-color: var(--walnut); }
-.btn-cream { background: var(--oat); color: var(--walnut); border-color: var(--oat); }
-.btn-cream:hover { background: var(--linen); border-color: var(--linen); }
+.btn-outline { background: transparent; color: var(--ink); }
+.btn-outline:hover { background: var(--ink); color: var(--blush); border-color: var(--ink); }
+.btn-cream { background: var(--blush); color: var(--ink); border-color: var(--blush); }
+.btn-cream:hover { background: var(--heather); border-color: var(--heather); }
 
 .link-arrow {
   font-size: .9rem;
   text-decoration: none;
-  border-bottom: 1px solid var(--oak);
+  border-bottom: 1px solid var(--mauve-rose);
   padding-bottom: 2px;
 }
 .link-arrow::after { content: " →"; }
@@ -109,20 +110,20 @@ p { margin: 0 0 1em; }
 .show-guesses .draft-banner {
   display: block;
   background: var(--ink);
-  color: var(--oat);
+  color: var(--blush);
   text-align: center;
   font-size: .78rem;
   letter-spacing: .04em;
   padding: .45rem 1rem;
 }
 .show-guesses .guess {
-  outline: 1.5px dashed var(--oak);
+  outline: 1.5px dashed var(--mauve-rose);
   outline-offset: 3px;
   border-radius: 2px;
 }
 
 /* Current page in the nav */
-.nav a[aria-current="page"]:not(.btn) { color: var(--walnut); border-bottom: 1px solid var(--oak); padding-bottom: 2px; }
+.nav a[aria-current="page"]:not(.btn) { color: var(--mauve-dark); border-bottom: 1px solid var(--mauve-rose); padding-bottom: 2px; }
 
 /* Header */
 .site-header {
@@ -148,7 +149,7 @@ p { margin: 0 0 1em; }
   font-size: .85rem;
   letter-spacing: .03em;
 }
-.nav a:not(.btn):hover { color: var(--oak); }
+.nav a:not(.btn):hover { color: var(--mauve-dark); }
 
 /* Hero */
 .hero { padding-block: clamp(3.5rem, 9vw, 7rem) var(--section); }
@@ -164,7 +165,7 @@ p { margin: 0 0 1em; }
 .hero-art { position: relative; justify-self: center; width: min(100%, 380px); }
 .panel {
   aspect-ratio: 3 / 4;
-  background: linear-gradient(180deg, var(--linen) 0%, var(--panel-end) 100%);
+  background: linear-gradient(180deg, var(--heather) 0%, var(--panel-end) 100%);
   border-radius: 4px;
   display: flex;
   align-items: center;
@@ -228,7 +229,7 @@ p { margin: 0 0 1em; }
 
 /* Sections */
 .section { padding-block: var(--section); }
-.section-linen { background: var(--linen); }
+.section-linen { background: var(--heather); }
 .section-head { max-width: 40rem; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
 .section-note { color: var(--text-muted); font-size: .95rem; display: inline-block; }
 
@@ -287,12 +288,12 @@ p { margin: 0 0 1em; }
   grid-template-columns: repeat(5, 1fr);
   gap: var(--gap);
 }
-.steps li { border-top: 1px solid var(--walnut); padding-top: 1.2rem; }
+.steps li { border-top: 1px solid var(--ink); padding-top: 1.2rem; }
 .num {
   font-family: var(--serif);
   font-style: italic;
   font-size: 1.1rem;
-  color: var(--oak);
+  color: var(--mauve-dark);
   display: block;
   margin-bottom: .6rem;
 }
@@ -306,7 +307,7 @@ p { margin: 0 0 1em; }
   gap: var(--gap);
 }
 .price-card {
-  background: var(--oat);
+  background: var(--blush);
   padding: clamp(2rem, 4vw, 2.75rem);
   display: flex;
   flex-direction: column;
@@ -317,7 +318,7 @@ p { margin: 0 0 1em; }
   font-size: 3.2rem;
   font-weight: 300;
   line-height: 1;
-  color: var(--walnut);
+  color: var(--ink);
   margin: .3em 0 .6em;
 }
 .price-card p:not(.price) { font-size: .95rem; flex-grow: 1; }
@@ -343,21 +344,21 @@ p { margin: 0 0 1em; }
   top: 1.1rem;
   font-family: var(--sans);
   font-weight: 300;
-  color: var(--oak);
+  color: var(--mauve-dark);
   transition: transform .2s;
 }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { padding-bottom: 1.2rem; margin: 0; max-width: 40rem; }
 
 /* CTA */
-.cta { background: var(--walnut); color: var(--oat); padding-block: var(--section); text-align: center; }
+.cta { background: var(--ink); color: var(--blush); padding-block: var(--section); text-align: center; }
 .cta-inner { display: flex; flex-direction: column; align-items: center; }
 .cta-logo { width: 220px; height: auto; margin-bottom: 2.5rem; opacity: .95; }
-.cta h2 { color: var(--oat); }
-.cta p { color: var(--linen); }
+.cta h2 { color: var(--blush); }
+.cta p { color: var(--heather); }
 .cta .btn { margin-top: 1rem; }
 .cta-small { margin-top: 1.6rem; font-size: .9rem; }
-.cta-small a { color: var(--oat); }
+.cta-small a { color: var(--blush); }
 
 /* Footer */
 .site-footer { padding-block: 3rem; font-size: .85rem; }
