@@ -402,3 +402,9 @@ p { margin: 0 0 1em; }
   .brand img { width: 160px; }
   .steps { grid-template-columns: 1fr; }
 }
+
+/* Articles: coming soon */
+.coming-soon { text-align: center; padding-block: clamp(5rem, 12vw, 9rem); }
+.coming-soon .wrap { max-width: 36rem; }
+.coming-soon-hill { width: 140px; height: auto; margin: 0 auto 2rem; display: block; opacity: .85; }
+.coming-soon p:not(.eyebrow) { color: var(--text-muted); }
