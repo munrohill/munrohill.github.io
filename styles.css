@@ -170,7 +170,7 @@ p { margin: 0 0 1em; }
 .hero-art { position: relative; justify-self: center; width: min(100%, 380px); }
 .panel {
   aspect-ratio: 3 / 4;
-  background: linear-gradient(180deg, var(--blush) 0%, var(--heather) 100%);
+  background: transparent; /* block behind the logo removed for now */
   border-radius: 4px;
   display: flex;
   align-items: center;
