@@ -7,8 +7,9 @@ Open `index.html` in a browser to view it. Nothing has been deployed.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | All page content |
-| `styles.css` | Brand colors, fonts and layout |
+| `index.html` | Home page: hero, styles and the start section |
+| `work.html`, `service.html`, `how-it-works.html`, `pricing.html`, `faq.html` | One page per nav item. Header, start section and footer are repeated in each page, so change them in every file |
+| `styles.css` | Brand colors (all as variables at the top), fonts and layout |
 | `assets/logo-*.svg`, `assets/hill-walnut.svg` | Copies of the files in `../Logos` |
 | `assets/mark.svg` | The mark for the favicon and footer: the brushstroke hill alone (heavier small-size version from `Logos/Mark and hill`) |
 | `MunroHill-website-for-Canva.pptx` | The same page as 8 slides, for importing into Canva |
