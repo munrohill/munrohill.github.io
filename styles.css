@@ -17,11 +17,11 @@
   --line-soft: rgba(44, 42, 38, .14);
   --line: rgba(44, 42, 38, .2);
   --line-strong: rgba(44, 42, 38, .28);
-  --panel-end: #959079;
+  --panel-end: #B8949F;
   --sage-light: #E2DFD3; /* sage-tinted section band */
   --mauve-deep: #693F51; /* button hover */
   --header-bg: rgba(244, 230, 224, .92);
-  --tone-1: #ABA591;
+  --tone-1: #D4C2C4;
   --tone-2: #EAD5CD;
   --tone-3: #C9A9B2;
 
@@ -169,7 +169,7 @@ p { margin: 0 0 1em; }
 .hero-art { position: relative; justify-self: center; width: min(100%, 380px); }
 .panel {
   aspect-ratio: 3 / 4;
-  background: linear-gradient(180deg, var(--sage) 0%, var(--panel-end) 100%);
+  background: linear-gradient(180deg, var(--heather) 0%, var(--panel-end) 100%);
   border-radius: 4px;
   display: flex;
   align-items: center;
@@ -234,7 +234,7 @@ p { margin: 0 0 1em; }
 
 /* Sections */
 .section { padding-block: var(--section); }
-.section-linen { background: var(--sage-light); }
+.section-linen { background: var(--heather); }
 .section-head { max-width: 40rem; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
 .section-note { color: var(--text-muted); font-size: .95rem; display: inline-block; }
 
