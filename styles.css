@@ -429,3 +429,18 @@ body::before {
   pointer-events: none;
 }
 @media (max-width: 820px) { :root { --stripe-w: 8px; } }
+
+/* Column of dots just right of the stripe */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0; bottom: 0;
+  left: calc(var(--stripe-w) + 7px);
+  width: 4px;
+  background-image: radial-gradient(circle, var(--stripe) 1.6px, transparent 2px);
+  background-size: 4px 14px;
+  background-repeat: repeat-y;
+  z-index: 100;
+  pointer-events: none;
+}
+@media (max-width: 820px) { body::after { left: calc(var(--stripe-w) + 4px); width: 3px; background-size: 3px 11px; background-image: radial-gradient(circle, var(--stripe) 1.2px, transparent 1.6px); } }
