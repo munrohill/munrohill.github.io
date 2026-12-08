@@ -20,7 +20,8 @@
   --panel-end: #B8949F;
   --sage-light: #E2DFD3; /* sage-tinted section band */
   --mauve-deep: #693F51; /* button hover */
-  --header-bg: rgba(244, 230, 224, .92);
+  --shell: #FBF6F3;      /* page background */
+  --header-bg: rgba(251, 246, 243, .92);
   --tone-1: #D4C2C4;
   --tone-2: #EAD5CD;
   --tone-3: #C9A9B2;
@@ -39,7 +40,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
 
 body {
   margin: 0;
-  background: var(--blush);
+  background: var(--shell);
   color: var(--ink);
   font-family: var(--sans);
   font-weight: 300;
@@ -79,22 +80,22 @@ p { margin: 0 0 1em; }
 /* Buttons */
 .btn {
   display: inline-block;
-  background: var(--mauve-dark);
-  color: var(--blush);
+  background: var(--ink);
+  color: var(--shell);
   text-decoration: none;
   font-size: .8rem;
   font-weight: 500;
   letter-spacing: .14em;
   text-transform: uppercase;
   padding: 1rem 1.9rem;
-  border: 1px solid var(--mauve-dark);
+  border: 1px solid var(--ink);
   border-radius: 999px;
   white-space: nowrap;
   transition: background .2s, color .2s;
 }
-.btn:hover { background: var(--mauve-deep); border-color: var(--mauve-deep); }
+.btn:hover { background: var(--mauve-dark); border-color: var(--mauve-dark); }
 .btn-small { padding: .6rem 1.2rem; font-size: .7rem; }
-.btn-outline { background: transparent; color: var(--mauve-dark); }
+.btn-outline { background: transparent; color: var(--ink); }
 .btn-outline:hover { background: var(--mauve-dark); color: var(--blush); border-color: var(--mauve-dark); }
 .btn-cream { background: var(--blush); color: var(--mauve-dark); border-color: var(--blush); }
 .btn-cream:hover { background: #fff; border-color: #fff; }
@@ -169,7 +170,7 @@ p { margin: 0 0 1em; }
 .hero-art { position: relative; justify-self: center; width: min(100%, 380px); }
 .panel {
   aspect-ratio: 3 / 4;
-  background: linear-gradient(180deg, var(--heather) 0%, var(--panel-end) 100%);
+  background: linear-gradient(180deg, var(--blush) 0%, var(--heather) 100%);
   border-radius: 4px;
   display: flex;
   align-items: center;
@@ -234,7 +235,7 @@ p { margin: 0 0 1em; }
 
 /* Sections */
 .section { padding-block: var(--section); }
-.section-linen { background: var(--heather); }
+.section-linen { background: var(--blush); }
 .section-head { max-width: 40rem; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
 .section-note { color: var(--text-muted); font-size: .95rem; display: inline-block; }
 
@@ -356,16 +357,16 @@ p { margin: 0 0 1em; }
 .faq details p { padding-bottom: 1.2rem; margin: 0; max-width: 40rem; }
 
 /* CTA */
-.cta { background: var(--mauve-dark); color: var(--blush); padding-block: var(--section); text-align: center; }
+.cta { background: var(--heather); color: var(--ink); padding-block: var(--section); text-align: center; }
 .cta-inner { display: flex; flex-direction: column; align-items: center; }
 .cta-logo { width: 220px; height: auto; margin-bottom: 2.5rem; opacity: .95; }
-.cta h2 { color: var(--blush); }
-.cta p { color: var(--blush); }
+.cta h2 { color: var(--ink); }
+.cta p { color: var(--text-soft); }
 .cta .btn { margin-top: 1rem; }
 .cta-small { margin-top: 2.2rem; font-size: .9rem; }
 .social-buttons { display: flex; gap: .8rem; flex-wrap: wrap; justify-content: center; }
 .cta .social-buttons .btn { margin-top: .4rem; }
-.cta-small a { color: var(--blush); }
+.cta-small a { color: var(--mauve-dark); }
 
 /* Footer */
 .site-footer { padding-block: 3rem; font-size: .85rem; }
@@ -408,3 +409,10 @@ p { margin: 0 0 1em; }
 .coming-soon .wrap { max-width: 36rem; }
 .coming-soon-hill { width: 140px; height: auto; margin: 0 auto 2rem; display: block; opacity: .85; }
 .coming-soon p:not(.eyebrow) { color: var(--text-muted); }
+
+/* FAQ: ask a question */
+.ask-box { margin-top: clamp(2.5rem, 5vw, 3.5rem); background: var(--blush); border-radius: 4px; padding: clamp(1.8rem, 4vw, 2.6rem); text-align: center; }
+.ask-box h3 { font-size: 1.6rem; margin-bottom: .3em; }
+.ask-box p { color: var(--text-soft); max-width: 30rem; margin: 0 auto 1.4rem; }
+.ask-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
+.ask-box .ask-small { margin: 1.2rem auto 0; font-size: .88rem; color: var(--text-muted); }

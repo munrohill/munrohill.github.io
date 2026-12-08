@@ -28,7 +28,7 @@ Confirmed prices: $175 per room, $250 for open-plan spaces.
 | --- | --- | --- |
 | Turnaround | 7–10 business days | Doc's example |
 | "Start your design" buttons | Jump to the start section; its button opens an Instagram DM to @munrohillstudio | Intake form and hello@ email do not exist yet |
-| Email | Not shown on the site | hello@munrohill.com not set up yet |
+| Email | munrohillstudio@gmail.com, shown only in the FAQ question box | hello@munrohill.com not set up yet |
 | Portfolio | Three placeholder cards: own apartment and two concept rooms, with guessed descriptions | Portfolio not built yet |
 | Styles strip | "Your style, not ours" with six styles: Scandinavian, Japandi, mid-century modern, warm minimal, vintage and eclectic, modern classic | Style list chosen for the draft |
 | Voice | FAQ answers changed from "I" to studio voice ("Tell us…") | Notes: "I" only in client emails |
