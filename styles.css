@@ -21,7 +21,7 @@
   --sage-light: #E2DFD3; /* sage-tinted section band */
   --mauve-deep: #693F51; /* button hover */
   --shell: #FBF6F3;      /* page background */
-  --header-bg: rgba(251, 246, 243, .92);
+  --header-bg: rgba(212, 194, 196, .96); /* heather, same as the start section */
   --tone-1: #D4C2C4;
   --tone-2: #EAD5CD;
   --tone-3: #C9A9B2;
@@ -476,3 +476,11 @@ html::after {
 /* Keep content clear of the stripes and dots */
 .wrap { width: min(var(--wrap), 100% - 2 * var(--gap) - 2 * (var(--stripe-w) + 12px)); }
 @media (max-width: 820px) { .hero-art { width: min(100%, 420px); } }
+
+/* Home hero, centered: logo, headline, lede, actions */
+.hero-centered { text-align: center; padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(3rem, 7vw, 5rem); }
+.hero-logo { display: block; width: min(100%, 440px); height: auto; margin: 0 auto clamp(2rem, 4vw, 3rem); }
+.hero-centered h1 { margin-inline: auto; }
+.hero-centered .lede { margin-inline: auto; max-width: 38rem; }
+.hero-centered .hero-actions { justify-content: center; }
+@media (max-width: 820px) { .hero-logo { width: min(100%, 300px); } }
