@@ -20,7 +20,9 @@
   --panel-end: #B8949F;
   --sage-light: #E2DFD3; /* sage-tinted section band */
   --mauve-deep: #693F51; /* button hover */
-  --shell: #FBF6F3;      /* page background */
+  --shell: #FAF6F0;      /* page background, warm cream */
+  --olive-text: #5E583E; /* olive for small text: eyebrows, active tab */
+  --olive-tint: #DCD6C1; /* soft olive band (start section) */
   --header-bg: rgba(212, 194, 196, .96); /* heather, same as the start section */
   --tone-1: #D4C2C4;
   --tone-2: #EAD5CD;
@@ -73,7 +75,7 @@ p { margin: 0 0 1em; }
   font-weight: 500;
   letter-spacing: .28em;
   text-transform: uppercase;
-  color: var(--mauve-dark);
+  color: var(--olive-text);
   margin-bottom: 1.1rem;
 }
 
@@ -105,7 +107,7 @@ p { margin: 0 0 1em; }
 .link-arrow {
   font-size: .9rem;
   text-decoration: none;
-  border-bottom: 1px solid var(--mauve-rose);
+  border-bottom: 1px solid var(--stripe);
   padding-bottom: 2px;
 }
 .link-arrow::after { content: " →"; }
@@ -128,7 +130,7 @@ p { margin: 0 0 1em; }
 }
 
 /* Current page in the nav */
-.nav a[aria-current="page"]:not(.btn) { color: var(--mauve-dark); border-bottom: 1px solid var(--mauve-rose); padding-bottom: 2px; }
+.nav a[aria-current="page"]:not(.btn) { color: var(--olive-text); border-bottom: 1px solid var(--stripe); padding-bottom: 2px; }
 
 /* Header */
 .site-header {
@@ -357,7 +359,7 @@ p { margin: 0 0 1em; }
 .faq details p { padding-bottom: 1.2rem; margin: 0; max-width: 40rem; }
 
 /* CTA */
-.cta { background: var(--heather); color: var(--ink); padding-block: var(--section); text-align: center; }
+.cta { background: var(--olive-tint); color: var(--ink); padding-block: var(--section); text-align: center; }
 .cta-inner { display: flex; flex-direction: column; align-items: center; }
 .cta-logo { width: 220px; height: auto; margin-bottom: 2.5rem; opacity: .95; }
 .cta h2 { color: var(--ink); }
