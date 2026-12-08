@@ -25,8 +25,8 @@
   --olive-tint: #DCD6C1; /* soft olive band (start section) */
   --header-bg: rgba(212, 194, 196, .96); /* heather, same as the start section */
   --tone-1: #D4C2C4;
-  --tone-2: #EAD5CD;
-  --tone-3: #C9A9B2;
+  --tone-2: #D4C2C4;
+  --tone-3: #D4C2C4;
 
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
@@ -315,7 +315,7 @@ p { margin: 0 0 1em; }
   gap: var(--gap);
 }
 .price-card {
-  background: var(--blush);
+  background: var(--heather);
   padding: clamp(2rem, 4vw, 2.75rem);
   display: flex;
   flex-direction: column;
@@ -413,7 +413,7 @@ p { margin: 0 0 1em; }
 .coming-soon p:not(.eyebrow) { color: var(--text-muted); }
 
 /* FAQ: ask a question */
-.ask-box { margin-top: clamp(2.5rem, 5vw, 3.5rem); background: var(--blush); border-radius: 4px; padding: clamp(1.8rem, 4vw, 2.6rem); text-align: center; }
+.ask-box { margin-top: clamp(2.5rem, 5vw, 3.5rem); background: var(--heather); border-radius: 4px; padding: clamp(1.8rem, 4vw, 2.6rem); text-align: center; }
 .ask-box h3 { font-size: 1.6rem; margin-bottom: .3em; }
 .ask-box p { color: var(--text-soft); max-width: 30rem; margin: 0 auto 1.4rem; }
 .ask-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
