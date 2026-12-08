@@ -151,12 +151,12 @@ p { margin: 0 0 1em; }
   background: linear-gradient(180deg, var(--linen) 0%, #d1c5b4 100%);
   border-radius: 4px;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
-  padding: 0 12% 22%;
+  padding: 0 2%;
   overflow: hidden;
 }
-.panel-hill { width: 100%; opacity: .9; }
+.panel-logo { width: 100%; height: auto; }
 .swatches {
   list-style: none;
   margin: 1.2rem 0 0;
