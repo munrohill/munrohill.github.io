@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Munro Hill | Wardrobe</title>
+  <meta name="description" content="Munro Hill Wardrobe: well-made secondhand clothing and accessories, chosen one piece at a time. Ships across the US.">
+  <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="wardrobe.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="./" class="brand" aria-label="Munro Hill Wardrobe, home">
+        <img src="../assets/hill-ink.svg" alt="" class="brand-hill" width="56" height="13">
+        <span class="brand-name">Munro Hill</span><span class="brand-sep" aria-hidden="true">|</span><span class="brand-tag">Wardrobe</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#shop" aria-current="page">Shop</a>
+        <a href="#about">About</a>
+        <a href="#policies">Shipping &amp; policies</a>
+        <a href="../" class="nav-studio">Studio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero hero-centered w-hero">
+      <div class="wrap">
+        <p class="eyebrow">Munro Hill Wardrobe</p>
+        <h1>Well-made clothes,<br> second time&nbsp;around.</h1>
+        <p class="lede">Secondhand clothing and accessories, chosen one piece at a time for good fabric, good construction, and staying power. Every piece is one of a kind.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn">Shop the rack</a>
+          <a href="#about" class="link-arrow">How we choose</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="wrap">
+        <div class="shop-head">
+          <h2>The rack</h2>
+          <div class="filters" role="group" aria-label="Filter by category">
+            <button class="chip is-on" data-cat="all">All</button>
+            <button class="chip" data-cat="Tops">Tops</button>
+            <button class="chip" data-cat="Outerwear">Outerwear</button>
+            <button class="chip" data-cat="Bottoms">Bottoms</button>
+            <button class="chip" data-cat="Dresses">Dresses</button>
+            <button class="chip" data-cat="Shoes">Shoes</button>
+            <button class="chip" data-cat="Bags">Bags</button>
+            <button class="chip" data-cat="Accessories">Accessories</button>
+          </div>
+        </div>
+        <ul class="rack" id="rack"></ul>
+        <p class="empty" id="empty" hidden>Nothing here right now. New pieces go up often.</p>
+      </div>
+    </section>
+
+    <section class="section about-band" id="about">
+      <div class="wrap split-2">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>How we choose</h2>
+        </div>
+        <div>
+          <p>Munro Hill Wardrobe is the clothing side of Munro Hill Studio. We look for pieces that were made well the first time: natural fibers, solid seams, classic shapes, and brands that hold up.</p>
+          <p>Each piece is checked, cleaned, and measured before it goes up, and any flaw is named and photographed. If it isn&rsquo;t something we&rsquo;d wear, it doesn&rsquo;t make the rack.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="policies">
+      <div class="wrap">
+        <h2>Shipping &amp; policies</h2>
+        <div class="policy-grid">
+          <div><h3>Shipping</h3><p>Ships across the US within 2 business days of purchase, with tracking. Shipping cost is shown at checkout.</p></div>
+          <div><h3>One of a kind</h3><p>Every piece is a single item. First to pay gets it, and we can&rsquo;t hold pieces.</p></div>
+          <div><h3>All sales final</h3><p>Please check measurements and photos before buying. Measurements are taken flat, and condition is described honestly.</p></div>
+          <div><h3>Questions</h3><p>Message us on <a href="https://www.instagram.com/munrohillstudio/">Instagram</a> or email <a href="mailto:munrohillstudio@gmail.com">munrohillstudio@gmail.com</a> for more photos or measurements.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="../assets/mark.svg" alt="" width="40" height="40">
+        <p>Well-made clothes, second time around.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../">Munro Hill Studio</a></li>
+        <li><a href="https://www.instagram.com/munrohillstudio/">Instagram</a></li>
+      </ul>
+      <p class="footer-legal">© 2026 Munro Hill. Secondhand items, sold as described.</p>
+    </div>
+  </footer>
+
+  <dialog class="item" id="item" aria-labelledby="item-title">
+    <button class="item-close" id="item-close" aria-label="Close">×</button>
+    <div class="item-grid">
+      <div class="item-photos" id="item-photos"></div>
+      <div class="item-info">
+        <p class="eyebrow" id="item-brand"></p>
+        <h2 id="item-title"></h2>
+        <p class="item-price" id="item-price"></p>
+        <p id="item-desc"></p>
+        <dl class="item-specs" id="item-specs"></dl>
+        <a class="btn" id="item-buy" href="#">Buy now</a>
+        <p class="fine-print">One of a kind. All sales final.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="products.js"></script>
+  <script src="wardrobe.js"></script>
+</body>
+</html>
